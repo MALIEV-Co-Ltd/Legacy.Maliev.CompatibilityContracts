@@ -1,6 +1,7 @@
 # Legacy.Maliev.CompatibilityContracts
 
-This public .NET 10 repository owns only the message contracts required to keep
+This public repository targets .NET 10 and .NET 11 with SDK 11.0.100.
+It owns only the message contracts required to keep
 extracted legacy MALIEV services wire-compatible.
 
 ## Non-negotiable boundaries

@@ -1,6 +1,8 @@
 # Legacy.Maliev.CompatibilityContracts
 
-Minimal .NET 10 wire contracts retained by extracted legacy MALIEV services.
+Minimal wire contracts retained by extracted legacy MALIEV services. Use the .NET 11
+SDK (11.0.100) to build the .NET 10 and .NET 11 targets; the .NET 10 target
+remains available for existing consumers.
 
 The initial package intentionally preserves the existing
 `Maliev.MessagingContracts.Contracts.*` CLR namespaces because those names are part
